@@ -27,30 +27,50 @@ Designed with clean architecture, separation of concerns, and future scalability
 Layer Technology
 
 Runtime Node.js
+
 Framework Express.js
+
 Language TypeScript
+
 Database MySQL / MariaDB
+
 Security Helmet, Rate-limit
+
 Logging Winston
+
 Validation Zod
+
 Dev Tooling ts-node-dev
 
 📁 Project Structure
 
 src/
 ├── app.ts
+
 ├── server.ts
+
 ├── routes.ts
+
 ├── config/
+
 │ └── database.ts
+
 ├── modules/
+
 │ └── product/
+
 │ ├── product.controller.ts
+
 │ ├── product.service.ts
+
 │ ├── product.repository.ts
+
 │ ├── product.routes.ts
+
 │ └── product.types.ts
+
 ├── middlewares/
+
 │ └── error.middleware.ts
 
 🚀 Getting Started
@@ -70,11 +90,15 @@ npm install
 Create .env file:
 
 PORT=3000
+
 NODE_ENV=development
 
 DB_HOST=localhost
+
 DB_USER=root
+
 DB_PASSWORD=your_password
+
 DB_NAME=cosmetics_db
 
 JWT_SECRET=change_me
@@ -106,14 +130,23 @@ POST /api/v1/products
 Example Response
 
 {
+
 "success": true,
+
 "data": {
+
 "id": 1,
+
 "name": "Matte Red Lipstick",
+
 "price": 499,
+
 "images": [],
+
 "swatches": []
+
 }
+
 }
 
 🧠 Architecture Principles
